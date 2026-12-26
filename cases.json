@@ -1,0 +1,171 @@
+[
+  {
+    "title": "Quiet desk",
+    "expected": "No scored attempts",
+    "input": {
+      "owner": "desk-A",
+      "records": [
+        [
+          "skip",
+          null
+        ],
+        [
+          "missing",
+          null
+        ]
+      ]
+    }
+  },
+  {
+    "title": "Flat desk",
+    "expected": "Mean +0.00 cents",
+    "input": {
+      "owner": "desk-A",
+      "records": [
+        [
+          "target",
+          10
+        ],
+        [
+          "stop",
+          -10
+        ]
+      ]
+    }
+  },
+  {
+    "title": "Missing ledger",
+    "expected": "Unavailable",
+    "input": {
+      "owner": "desk-A",
+      "records": null
+    }
+  },
+  {
+    "title": "No attempts",
+    "expected": "Empty",
+    "input": {
+      "owner": "desk-A",
+      "records": []
+    }
+  },
+  {
+    "title": "Different owner",
+    "expected": "Unavailable",
+    "input": {
+      "owner": "desk-B",
+      "records": [
+        [
+          "target",
+          45
+        ]
+      ]
+    }
+  },
+  {
+    "title": "Malformed skip",
+    "expected": "Invalid record",
+    "input": {
+      "owner": "desk-A",
+      "records": [
+        [
+          "skip",
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "title": "Old outcome",
+    "expected": "Mean +9.00 cents",
+    "input": {
+      "owner": "desk-A",
+      "records": [
+        [
+          "timeout",
+          9
+        ],
+        [
+          "skip",
+          null
+        ],
+        [
+          "skip",
+          null
+        ],
+        [
+          "skip",
+          null
+        ],
+        [
+          "skip",
+          null
+        ],
+        [
+          "skip",
+          null
+        ],
+        [
+          "skip",
+          null
+        ],
+        [
+          "skip",
+          null
+        ],
+        [
+          "skip",
+          null
+        ],
+        [
+          "skip",
+          null
+        ],
+        [
+          "skip",
+          null
+        ],
+        [
+          "skip",
+          null
+        ],
+        [
+          "skip",
+          null
+        ],
+        [
+          "skip",
+          null
+        ],
+        [
+          "skip",
+          null
+        ],
+        [
+          "skip",
+          null
+        ],
+        [
+          "skip",
+          null
+        ],
+        [
+          "skip",
+          null
+        ],
+        [
+          "skip",
+          null
+        ],
+        [
+          "skip",
+          null
+        ],
+        [
+          "skip",
+          null
+        ]
+      ]
+    }
+  }
+]
