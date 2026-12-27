@@ -6,19 +6,19 @@ I built Visual Lab to compare two paper desks without asking either to run again
 
 [**Download the offline demo**](https://raw.githubusercontent.com/Quant-Grade/QG-Visual-Lab-/main/demo.html) · [Project ZIP](https://github.com/Quant-Grade/QG-Visual-Lab-/archive/refs/heads/main.zip) · [Engineering notes](https://github.com/Quant-Grade/Quant-Grade/blob/main/projects/visual-lab.md)
 
-## Sixty attempts. Three outcomes.
+## Three scored attempts out of 60. One out of 59.
 
-The reader checks ownership before taking a snapshot of each Market Agents ledger. A saved export ties the view to its inputs. That makes an old screen reproducible, at the cost of having to show how old it is.
+The original display compares two Market Agents ledgers. Only four attempts across the two desks had a scored outcome. These counts describe how much evidence reached the scoreboard. They tell us nothing about the win rate.
 
-![Desk identity → Snapshot → Export → Display. Attempts recorded. None scored. Leave mean blank.](docs/decision.svg)
+![In a historical display, three of 60 attempts on one desk and one of 59 on the other were scored. Bright marks count scored attempts.](docs/decision.svg)
 
-**Read-only reporting design · offline scoring exercise.** The design notes describe the wider project. The public exercise isolates one behavior with sample data. Operational inputs and the wider implementation stay private.
+In the public exercise, compare **Quiet desk** with **Flat desk**. One has no scores. The other has two outcomes that cancel out. The sample runs offline without access to either private ledger.
 
 ## Read the denominator first
 
 The reader checks that the ledger belongs to the intended desk, takes a read-only snapshot and preserves the original status of each recent record. Stop, target and timeout are terminal outcomes with simulated profit or loss. Rejected proposals, missing inputs and unscored attempts should have no numeric return.
 
-One historical display showed 60 and 59 attempts. Only three on the first desk and one on the second were scored. Dividing each result by all attempts answers a different question from averaging completed simulations. Neither desk had enough scored examples in that view to support a confident comparison.
+The historical sample above is too small to rank the desks. Dividing total returns by attempts would also give a different answer from the average across completed simulations.
 
 <details>
 <summary>Inspect the responsibilities</summary>
@@ -33,9 +33,9 @@ One historical display showed 60 and 59 attempts. Only three on the first desk a
 
 The human view and the machine-readable snapshot are separate files. Each can be replaced cleanly while an interrupted refresh leaves them on different generations. Compare the snapshot identity and ledger-read time before treating a difference as a change in performance. An operator proposal on the page remains a proposal.
 
-## Try the public edition
+## Put a zero beside a missing result
 
-Save [demo.html](demo.html) with **Download raw file** and open it locally. The browser compares 7 synthetic scenarios evaluated by the [Python model](demo.py). Use **Inspect the sample input** to see the values behind each decision.
+Save [demo.html](demo.html) with **Download raw file** and open it locally. Choose **Inspect the sample input** to compare the saved cases with the [Python exercise](demo.py).
 
 ![Quiet desk — No scored attempts](art/first.svg)
 
@@ -55,7 +55,7 @@ Compare a quiet desk with a breakeven result. Inspect the sample inputs to see w
 
 Each eligible return uses synthetic whole cents. The display separates the recent twenty attempts from the lifetime denominator.
 
-**Look closer.** Compare a quiet desk with a flat desk. Only one can report an average of zero. Now ask whether both displays tell you how many attempts qualified.
+Compare a quiet desk with a flat desk. Only one can report an average of zero. Now ask whether both displays tell you how many attempts qualified.
 
 ### Run locally
 
